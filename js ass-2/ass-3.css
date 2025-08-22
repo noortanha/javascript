@@ -1,0 +1,62 @@
+.container {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.cart-container {
+  width: 250px;
+  padding: 10px;
+  text-align: center;
+  position: fixed;
+  right: 10px;
+  top: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 1px 1px 6px rgba(0,0,0,0.1);
+}
+
+.drinksContainer {
+  
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  gap: 15px;
+  padding: 20px;
+}
+
+.drink-card {
+  background: #f8f8f8;
+  width: 280px;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  box-shadow: 1px 1px 5px rgba(0,0,0,0.1);
+  }
+
+.drink-card img {
+  width: 280px;
+  height: 280px;
+  border-radius: 6px;
+  max-height: 150px;
+  object-fit: cover;
+}
+
+.drink-card button {
+  margin: 5px;
+  padding: 5px 10px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.close{
+    display: flex;
+    justify-content: center;
+    width: 100px;
+    margin: 10px;
+}
+.drink-card button:hover {
+  background: #45a049;
+}
